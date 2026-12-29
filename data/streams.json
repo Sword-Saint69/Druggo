@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-08T13:00:42Z",
+    "generated": "2026-12-29T18:56:59Z",
     "source": "scrape_live.py",
-    "count": 73,
-    "ephemeral_count": 0,
-    "verified_now": 33
+    "count": 95,
+    "ephemeral_count": 2,
+    "verified_now": 56
   },
   "items": [
     {
@@ -133,8 +133,8 @@
     {
       "id": "dg_be87f945d65653dd",
       "type": "tv",
-      "name": "CA : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
-      "description": "Source: highfly-sports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
+      "description": "Source: highfly-sports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "highfly-sports"
@@ -143,7 +143,7 @@
       "addon": "highfly-sports",
       "stream": {
         "url": "https://sports.highfly.to/configure",
-        "title": "CA : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.\nhighfly-sports",
+        "title": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.\nhighfly-sports",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": true
@@ -151,13 +151,261 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_a210005e2ce82fd9",
+      "type": "tv",
+      "name": "Benevento vs Padova - SD STREAM",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.55/hls/GTGTGTAA.m3u8",
+        "title": "Benevento vs Padova - SD STREAM\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-08T13:00:41Z"
+    },
+    {
+      "id": "dg_c9eab5e86cf43545",
+      "type": "tv",
+      "name": "Casa Pia vs Famalicao - CRICFy LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.41/hls/FRRRAA.m3u8",
+        "title": "Casa Pia vs Famalicao - CRICFy LIVE\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_768f61189981684e",
+      "type": "tv",
+      "name": "Casa Pia vs Famalicao - SK LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=e1b881e2e2e3a5f55f2abb3b897a93ab&txTime=6B3411BC",
+        "title": "Casa Pia vs Famalicao - SK LIVE\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://player.on7z.com/",
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_c5e66df0caf056a9",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_23ffdbe8def8666d",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_d2656b3adb158d00",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_7ec2e1d396a8c5e2",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_85b5be51429797a3",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_c509ec94dbdbd051",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/ViY6nAqRQ3JVPMggMscmYg/1799175385/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
     },
     {
       "id": "dg_6502494f4624450d",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (100p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (100p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -166,7 +414,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008-video_eng=401000.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (100p)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (100p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -174,13 +422,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_d2d97689f775b410",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (200p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (200p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -189,7 +437,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=751000.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (200p)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (200p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -197,13 +445,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_c5c89d6dc12001e6",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (350p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (350p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -212,7 +460,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1001000.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (350p)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (350p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -220,36 +468,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
-    },
-    {
-      "id": "dg_cc3dea3937e34986",
-      "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (750p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_e084f414906214c8",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -258,7 +483,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=2200000.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (750p)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (750p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -266,13 +491,36 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_cc3dea3937e34986",
+      "type": "tv",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (750p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_4c2629d95f91a09b",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -281,7 +529,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -332,13 +580,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_2b4c08dd6d5f1ba9",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -347,7 +595,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Sub-stream)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (Sub-stream)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -355,13 +603,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_27df7e8dddbbfffb",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -370,7 +618,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - CRICFy LIVE (Sub-stream)\nstremverse",
+        "title": "Hull City vs Leeds United - CRICFy LIVE (Sub-stream)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -378,13 +626,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_a69d1a31da81c277",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - PLAYFy TV+ HD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -393,7 +641,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (1080p)\nstremverse",
+        "title": "Hull City vs Leeds United - PLAYFy TV+ HD (1080p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -405,13 +653,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_12dc11527d846ae9",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (270p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - PLAYFy TV+ HD (270p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -420,7 +668,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (270p)\nstremverse",
+        "title": "Hull City vs Leeds United - PLAYFy TV+ HD (270p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -432,13 +680,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_3ff1e646968ac4e5",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - PLAYFy TV+ HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -447,7 +695,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (360p)\nstremverse",
+        "title": "Hull City vs Leeds United - PLAYFy TV+ HD (360p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -459,13 +707,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_218c104f95f5063a",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - PLAYFy TV+ HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -474,7 +722,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (720p)\nstremverse",
+        "title": "Hull City vs Leeds United - PLAYFy TV+ HD (720p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -486,13 +734,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_ffd920645d7d1a26",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - PLAYFy TV+ HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -501,7 +749,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-        "title": "Al-Shorta vs East Bengal FC - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
+        "title": "Hull City vs Leeds United - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -538,13 +786,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:57Z"
     },
     {
       "id": "dg_ccebbd306896b1c5",
       "type": "tv",
-      "name": "Al-Shorta vs East Bengal FC - SK LIVE",
-      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
+      "name": "Hull City vs Leeds United - SK LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -553,7 +801,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "https://file.genoads.com/ch1.m3u8",
-        "title": "Al-Shorta vs East Bengal FC - SK LIVE\nstremverse",
+        "title": "Hull City vs Leeds United - SK LIVE\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -561,59 +809,7 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_a210005e2ce82fd9",
-      "type": "tv",
-      "name": "Benevento vs Padova - SD STREAM",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "http://193.47.62.55/hls/GTGTGTAA.m3u8",
-        "title": "Benevento vs Padova - SD STREAM\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "Referer": "http://www.fawanews.sc/",
-              "Origin": "http://www.fawanews.sc",
-              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_46b00b936669a663",
-      "type": "tv",
-      "name": "Benevento vs Padova - Use Mediaflow proxy or Xtra subscription.",
-      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://stremverse1.alwaysdata.net/",
-        "title": "Benevento vs Padova - Use Mediaflow proxy or Xtra subscription.\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": true
-        }
-      },
-      "qualities": [],
-      "is_m3u8": false,
-      "last_ok": "2026-12-08T13:00:41Z"
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_4937e50f2b4dd1ab",
@@ -637,175 +833,6 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_6d8350c2c013a59a",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (144p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/144p.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (144p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
-    },
-    {
-      "id": "dg_c4138f90948843a7",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (240p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/240p.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (240p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
-    },
-    {
-      "id": "dg_71064f7c9738c509",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/360p.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_f75cf77be0e9ffb8",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/480p.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (480p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_47e932b9d4b188e9",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/720p.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:41Z"
-    },
-    {
-      "id": "dg_5596a55737f87dcd",
-      "type": "tv",
-      "name": "International League T20 - TEN SPORTS HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-08 13:00 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-        "title": "International League T20 - TEN SPORTS HD (Auto) 1280x720 3.85Mbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3845600,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "854x480",
-          "bandwidth": 1095600,
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 600600,
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "426x240",
-          "bandwidth": 380600,
-          "codecs": "avc1.640015,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "256x144",
-          "bandwidth": 237600,
-          "codecs": "avc1.64000c,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-08T13:00:42Z"
     },
     {
       "id": "dg_abe7b2a6d4ae1ddd",
@@ -917,6 +944,704 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-08T13:00:41Z"
+    },
+    {
+      "id": "dg_8e5716dd89f45126",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (144p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/144p.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (144p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_3b1d365e8891de22",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (240p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/240p.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (240p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_d5e2a8154051f8fd",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/360p.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_f2b80ff919e2e2a7",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/480p.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_84a28347f8eba72f",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/720p.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_2e7504d07094bd51",
+      "type": "tv",
+      "name": "South Africa Women vs India Women - A SPORTS HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+        "title": "South Africa Women vs India Women - A SPORTS HD (Auto) 1280x720 3.85Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3845600,
+          "codecs": "avc1.640020,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "854x480",
+          "bandwidth": 1095600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 600600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "426x240",
+          "bandwidth": 380600,
+          "codecs": "avc1.640015,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "256x144",
+          "bandwidth": 237600,
+          "codecs": "avc1.64000c,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_afc7b5fabb925af3",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_4b6d327b518a7b49",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-378.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_e0e32f52025d6956",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_6ce6b99c68410107",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-378.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_63784888c756abfc",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_8f5cc44e9b65dc2e",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-378.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/idYA7j24ch_CgRdjNgt3wg/1799175369/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "T20 International Women - SKY CRICKET FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_f7518592ec470fae",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (144p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/144p.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (144p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_6d221a95ba520d45",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (240p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/240p.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (240p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_88192c0338868eba",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/360p.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_5b397c2190fedce7",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/480p.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_2511516c952bce31",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_ecec4909c25345b5",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - PTV SPORTS HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "title": "Trans-Tasman Trophy - PTV SPORTS HD (Auto) 1280x720 3.85Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3845600,
+          "codecs": "avc1.640020,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "854x480",
+          "bandwidth": 1095600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 600600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "426x240",
+          "bandwidth": 380600,
+          "codecs": "avc1.640015,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "256x144",
+          "bandwidth": 237600,
+          "codecs": "avc1.64000c,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_45e6f92964e88a6c",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - SD SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.44/hls/55666.m3u8",
+        "title": "Trans-Tasman Trophy - SD SERVER\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
+              "Origin": "http://www.fawanews.sc",
+              "Referer": "http://www.fawanews.sc/"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_6d8350c2c013a59a",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (144p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/144p.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (144p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_c4138f90948843a7",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (240p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/240p.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (240p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_71064f7c9738c509",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/360p.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:59Z"
+    },
+    {
+      "id": "dg_f75cf77be0e9ffb8",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/480p.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_47e932b9d4b188e9",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/720p.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_5596a55737f87dcd",
+      "type": "tv",
+      "name": "Trans-Tasman Trophy - TEN SPORTS HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "title": "Trans-Tasman Trophy - TEN SPORTS HD (Auto) 1280x720 3.85Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3845600,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "854x480",
+          "bandwidth": 1095600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 600600,
+          "codecs": "avc1.64001e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "426x240",
+          "bandwidth": 380600,
+          "codecs": "avc1.640015,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "256x144",
+          "bandwidth": 237600,
+          "codecs": "avc1.64000c,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
     },
     {
       "id": "dg_0d05382e87edeabc",
@@ -1062,6 +1787,150 @@
       "last_ok": "2026-12-08T13:00:41Z"
     },
     {
+      "id": "dg_bd08feca9c8a32ba",
+      "type": "tv",
+      "name": "Wrexham vs Blackburn Rovers - LOW SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.44/hls/Y999.m3u8",
+        "title": "Wrexham vs Blackburn Rovers - LOW SERVER\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_46b00b936669a663",
+      "type": "tv",
+      "name": "Wrexham vs Blackburn Rovers - Use Mediaflow proxy or Xtra subscription.",
+      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://stremverse1.alwaysdata.net/",
+        "title": "Wrexham vs Blackburn Rovers - Use Mediaflow proxy or Xtra subscription.\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      "qualities": [],
+      "is_m3u8": false,
+      "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_040934898c86e623",
+      "type": "tv",
+      "name": "WWE NXT - HD SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+        "title": "WWE NXT - HD SERVER\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_1924183a4a6545bf",
+      "type": "tv",
+      "name": "WWE NXT ALT",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+        "title": "WWE NXT ALT\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_4b0799b6e887752c",
+      "type": "tv",
+      "name": "WWE NXT HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+        "title": "WWE NXT HD\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_b956353878cbf95e",
+      "type": "tv",
+      "name": "WWE NXT HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+        "title": "WWE NXT HD\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
       "id": "dg_22010d0410b84f23",
       "type": "tv",
       "name": "Afghanistan vs Zimbabwe",
@@ -1117,175 +1986,6 @@
           "bandwidth": "3322120",
           "codecs": "avc1.640028,mp4a.40.2",
           "fps": "25.000"
-        }
-      ],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_8e5716dd89f45126",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/144p.m3u8",
-        "title": "Afghanistan vs Zimbabwe\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_3b1d365e8891de22",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/240p.m3u8",
-        "title": "Afghanistan vs Zimbabwe\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_d5e2a8154051f8fd",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/360p.m3u8",
-        "title": "Afghanistan vs Zimbabwe\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_f2b80ff919e2e2a7",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/480p.m3u8",
-        "title": "Afghanistan vs Zimbabwe\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_84a28347f8eba72f",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/720p.m3u8",
-        "title": "Afghanistan vs Zimbabwe\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_2e7504d07094bd51",
-      "type": "tv",
-      "name": "Afghanistan vs Zimbabwe",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3845600",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-        "title": "Afghanistan vs Zimbabwe 1280x720 3845600\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "1280x720",
-          "bandwidth": "3845600",
-          "codecs": "avc1.640020,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "854x480",
-          "bandwidth": "1095600",
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": "600600",
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "426x240",
-          "bandwidth": "380600",
-          "codecs": "avc1.640015,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "256x144",
-          "bandwidth": "237600",
-          "codecs": "avc1.64000c,mp4a.40.2",
-          "fps": null
         }
       ],
       "is_m3u8": true
@@ -1626,175 +2326,6 @@
       "is_m3u8": true
     },
     {
-      "id": "dg_f7518592ec470fae",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/144p.m3u8",
-        "title": "Pakistan vs Sri Lanka\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_6d221a95ba520d45",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/240p.m3u8",
-        "title": "Pakistan vs Sri Lanka\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_88192c0338868eba",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/360p.m3u8",
-        "title": "Pakistan vs Sri Lanka\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_5b397c2190fedce7",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/480p.m3u8",
-        "title": "Pakistan vs Sri Lanka\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_2511516c952bce31",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 0",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
-        "title": "Pakistan vs Sri Lanka\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true
-    },
-    {
-      "id": "dg_ecec4909c25345b5",
-      "type": "tv",
-      "name": "Pakistan vs Sri Lanka",
-      "description": "Source addon: stremverse-live\nDirect/checked stream\nContent-Type: application/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3845600",
-      "poster": null,
-      "posterShape": "square",
-      "genres": [
-        "stremverse-live"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse-live",
-      "stream": {
-        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-        "title": "Pakistan vs Sri Lanka 1280x720 3845600\nstremverse-live",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "1280x720",
-          "bandwidth": "3845600",
-          "codecs": "avc1.640020,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "854x480",
-          "bandwidth": "1095600",
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": "600600",
-          "codecs": "avc1.64001e,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "426x240",
-          "bandwidth": "380600",
-          "codecs": "avc1.640015,mp4a.40.2",
-          "fps": null
-        },
-        {
-          "resolution": "256x144",
-          "bandwidth": "237600",
-          "codecs": "avc1.64000c,mp4a.40.2",
-          "fps": null
-        }
-      ],
-      "is_m3u8": true
-    },
-    {
       "id": "dg_036241a5a670a784",
       "type": "tv",
       "name": "Sri Lanka Under-19 vs Afghanistan Under-19",
@@ -2129,6 +2660,134 @@
       },
       "qualities": [],
       "is_m3u8": true
+    },
+    {
+      "id": "dg_34f3f918c884406d",
+      "type": "tv",
+      "name": "Everton vs Manchester City - SKY SPORTS EPL (Auto)",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": true,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "title": "Everton vs Manchester City - SKY SPORTS EPL (Auto) 640x360 800kbps\nstremverse [may expire]",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 5500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 5500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_59778cc4c3fd88eb",
+      "type": "tv",
+      "name": "T20 International Women - SKY CRICKET FHD (Auto)",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-29 18:56 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": true,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "title": "T20 International Women - SKY CRICKET FHD (Auto) 640x360 800kbps\nstremverse [may expire]",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 5500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 5500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-29T18:56:58Z"
     }
   ]
 }
