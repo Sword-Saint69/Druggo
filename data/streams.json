@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-31T08:02:51Z",
+    "generated": "2026-12-31T16:18:24Z",
     "source": "scrape_live.py",
     "count": 205,
-    "ephemeral_count": 1,
-    "verified_now": 45
+    "ephemeral_count": 0,
+    "verified_now": 21
   },
   "items": [
     {
@@ -134,7 +134,7 @@
       "id": "dg_be87f945d65653dd",
       "type": "tv",
       "name": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
-      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "highfly-sports"
@@ -151,13 +151,13 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-31T08:02:42Z"
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_8a1f00a9a4069db4",
       "type": "tv",
-      "name": "\ud83d\udd34 LIVE: Illawarra Hawks vs. South East Melbourne Phoenix - Sign in required",
-      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "name": "\ud83d\udd34 LIVE: Kaun Banega Crorepati - Sign in required",
+      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "nuviosports"
@@ -166,7 +166,7 @@
       "addon": "nuviosports",
       "stream": {
         "url": "https://nuviosports.xyz/configure",
-        "title": "\ud83d\udd34 LIVE: Illawarra Hawks vs. South East Melbourne Phoenix - Sign in required\nnuviosports",
+        "title": "\ud83d\udd34 LIVE: Kaun Banega Crorepati - Sign in required\nnuviosports",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -174,30 +174,7 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-31T08:02:41Z"
-    },
-    {
-      "id": "dg_46b00b936669a663",
-      "type": "tv",
-      "name": "A-League Men - Use Mediaflow proxy or Xtra subscription.",
-      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://stremverse1.alwaysdata.net/",
-        "title": "A-League Men - Use Mediaflow proxy or Xtra subscription.\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": true
-        }
-      },
-      "qualities": [],
-      "is_m3u8": false,
-      "last_ok": "2026-12-31T08:02:41Z"
+      "last_ok": "2026-12-31T16:18:18Z"
     },
     {
       "id": "dg_cbbb01c7e05510f2",
@@ -447,29 +424,6 @@
           "frame_rate": null
         }
       ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_ccebbd306896b1c5",
-      "type": "tv",
-      "name": "Adelaide Strikers vs Melbourne Stars - SK LIVE",
-      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://file.genoads.com/ch1.m3u8",
-        "title": "Adelaide Strikers vs Melbourne Stars - SK LIVE\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T08:02:42Z"
     },
@@ -967,10 +921,10 @@
       "last_ok": "2026-12-31T08:02:42Z"
     },
     {
-      "id": "dg_6502494f4624450d",
+      "id": "dg_ccebbd306896b1c5",
       "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (100p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "name": "Al-Ittihad vs Al-Taawoun - SK LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -978,8 +932,8 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008-video_eng=401000.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (100p)\nstremverse",
+        "url": "https://file.genoads.com/ch1.m3u8",
+        "title": "Al-Ittihad vs Al-Taawoun - SK LIVE\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -987,13 +941,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
+      "last_ok": "2026-12-31T16:18:18Z"
     },
     {
-      "id": "dg_d2d97689f775b410",
+      "id": "dg_4ca6352215d9f180",
       "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (200p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "name": "Al-Kholood vs Al-Hazem - CRICFy LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1001,216 +955,13 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=751000.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (200p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_c5c89d6dc12001e6",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (350p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1001000.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (350p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_cc3dea3937e34986",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (750p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_e084f414906214c8",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=2200000.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (750p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_4c2629d95f91a09b",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "224x100",
-          "bandwidth": 493000,
-          "codecs": "mp4a.40.2,avc1.66.30",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "448x200",
-          "bandwidth": 932000,
-          "codecs": "mp4a.40.2,avc1.66.30",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "784x350",
-          "bandwidth": 1197000,
-          "codecs": "mp4a.40.2,avc1.77.31",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "1680x750",
-          "bandwidth": 1727000,
-          "codecs": "mp4a.40.2,avc1.100.40",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "1680x750",
-          "bandwidth": 2468000,
-          "codecs": "mp4a.40.2,avc1.100.40",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": null,
-          "bandwidth": 68000,
-          "codecs": "mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": null,
-          "bandwidth": 136000,
-          "codecs": "mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_2b4c08dd6d5f1ba9",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Sub-stream)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_27df7e8dddbbfffb",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - CRICFy LIVE (Sub-stream)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_a69d1a31da81c277",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (1080p)\nstremverse",
+        "url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
+        "title": "Al-Kholood vs Al-Hazem - CRICFy LIVE\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
             "request": {
+              "Referer": "https://xlz.domainkqt.cc/",
               "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
             }
           }
@@ -1218,13 +969,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
-      "id": "dg_12dc11527d846ae9",
+      "id": "dg_46b00b936669a663",
       "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (270p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "name": "Al-Kholood vs Al-Hazem - Use Mediaflow proxy or Xtra subscription.",
+      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1232,126 +983,16 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (270p)\nstremverse",
+        "url": "https://stremverse1.alwaysdata.net/",
+        "title": "Al-Kholood vs Al-Hazem - Use Mediaflow proxy or Xtra subscription.\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
+          "notWebReady": true
         }
       },
       "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_3ff1e646968ac4e5",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_218c104f95f5063a",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
-        "title": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
-    },
-    {
-      "id": "dg_ffd920645d7d1a26",
-      "type": "tv",
-      "name": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-        "title": "Al-Ettifaq vs Al-Fayha - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "480x270",
-          "bandwidth": 148591,
-          "codecs": "mp4a.40.2,avc1.4D4015",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 330693,
-          "codecs": "mp4a.40.2,avc1.4D401E",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 751983,
-          "codecs": "mp4a.40.2,avc1.64001F",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 2336265,
-          "codecs": "mp4a.40.2,avc1.640032",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
+      "is_m3u8": false,
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_5d016601f249d79b",
@@ -1555,6 +1196,233 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_6502494f4624450d",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (100p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008-video_eng=401000.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (100p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_d2d97689f775b410",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (200p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=751000.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (200p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_c5c89d6dc12001e6",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (350p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1001000.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (350p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_e084f414906214c8",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=2200000.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (750p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_cc3dea3937e34986",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (750p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_4c2629d95f91a09b",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "224x100",
+          "bandwidth": 493000,
+          "codecs": "mp4a.40.2,avc1.66.30",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "448x200",
+          "bandwidth": 932000,
+          "codecs": "mp4a.40.2,avc1.66.30",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "784x350",
+          "bandwidth": 1197000,
+          "codecs": "mp4a.40.2,avc1.77.31",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "1680x750",
+          "bandwidth": 1727000,
+          "codecs": "mp4a.40.2,avc1.100.40",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "1680x750",
+          "bandwidth": 2468000,
+          "codecs": "mp4a.40.2,avc1.100.40",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": null,
+          "bandwidth": 68000,
+          "codecs": "mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": null,
+          "bandwidth": 136000,
+          "codecs": "mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_27df7e8dddbbfffb",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Sub-stream)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
+    },
+    {
+      "id": "dg_2b4c08dd6d5f1ba9",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - CRICFy LIVE (Sub-stream)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_53a3dd136214ba44",
@@ -1775,7 +1643,7 @@
       "id": "dg_db7a96efc3530380",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - AQ (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 08:02 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1792,13 +1660,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:41Z"
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_a69a21fe3ccf23a4",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - AQ (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1920x1080 10.63Mbps\nLast checked: 2026-12-31 08:02 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1920x1080 9.10Mbps\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1807,7 +1675,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-        "title": "D3 T20 Trophy - T SPORTS - AQ (Auto) 1920x1080 10.63Mbps\nstremverse",
+        "title": "D3 T20 Trophy - T SPORTS - AQ (Auto) 1920x1080 9.10Mbps\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -1816,19 +1684,19 @@
       "qualities": [
         {
           "resolution": "1920x1080",
-          "bandwidth": 10630000,
+          "bandwidth": 9100000,
           "codecs": "avc1.640029,mp4a.40.2",
           "frame_rate": "24.000"
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:43Z"
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_954f5acbf375fa2f",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - LQ",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 14:01 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1845,7 +1713,7 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T14:01:11Z"
+      "last_ok": "2026-12-31T16:18:19Z"
     },
     {
       "id": "dg_d54ce052c9067ff2",
@@ -2858,6 +2726,166 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_a69d1a31da81c277",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
+        "title": "NBA - PLAYFy TV+ HD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:18Z"
+    },
+    {
+      "id": "dg_12dc11527d846ae9",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD (270p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
+        "title": "NBA - PLAYFy TV+ HD (270p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:18Z"
+    },
+    {
+      "id": "dg_3ff1e646968ac4e5",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
+        "title": "NBA - PLAYFy TV+ HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:18Z"
+    },
+    {
+      "id": "dg_218c104f95f5063a",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
+        "title": "NBA - PLAYFy TV+ HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:18Z"
+    },
+    {
+      "id": "dg_ffd920645d7d1a26",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2026-12-31 16:18 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+        "title": "NBA - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "480x270",
+          "bandwidth": 148591,
+          "codecs": "mp4a.40.2,avc1.4D4015",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 330693,
+          "codecs": "mp4a.40.2,avc1.4D401E",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 751983,
+          "codecs": "mp4a.40.2,avc1.64001F",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2336265,
+          "codecs": "mp4a.40.2,avc1.640032",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T16:18:18Z"
     },
     {
       "id": "dg_19209787320df5a2",
@@ -5601,70 +5629,6 @@
       },
       "qualities": [],
       "is_m3u8": true
-    },
-    {
-      "id": "dg_59778cc4c3fd88eb",
-      "type": "tv",
-      "name": "Adelaide Strikers vs Melbourne Stars - SKY CRICKET - AQ (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 08:02 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": true,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "title": "Adelaide Strikers vs Melbourne Stars - SKY CRICKET - AQ (Auto) 640x360 800kbps\nstremverse [may expire]",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla"
-            }
-          }
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "640x360",
-          "bandwidth": 800000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 800000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3000000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3000000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 5500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 5500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T08:02:42Z"
     }
   ]
 }
