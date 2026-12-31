@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-30T21:36:47Z",
+    "generated": "2026-12-31T01:20:21Z",
     "source": "scrape_live.py",
-    "count": 166,
+    "count": 201,
     "ephemeral_count": 4,
-    "verified_now": 57
+    "verified_now": 48
   },
   "items": [
     {
@@ -134,7 +134,7 @@
       "id": "dg_be87f945d65653dd",
       "type": "tv",
       "name": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
-      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "highfly-sports"
@@ -151,13 +151,13 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-30T21:36:40Z"
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_8a1f00a9a4069db4",
       "type": "tv",
-      "name": "\ud83d\udd34 LIVE: Aston Villa vs. Liverpool - Sign in required",
-      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "name": "\ud83d\udd34 LIVE: All Elite Wrestling (AEW): Dynamite - Sign in required",
+      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "nuviosports"
@@ -166,7 +166,7 @@
       "addon": "nuviosports",
       "stream": {
         "url": "https://nuviosports.xyz/configure",
-        "title": "\ud83d\udd34 LIVE: Aston Villa vs. Liverpool - Sign in required\nnuviosports",
+        "title": "\ud83d\udd34 LIVE: All Elite Wrestling (AEW): Dynamite - Sign in required\nnuviosports",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -174,7 +174,7 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-30T21:36:38Z"
+      "last_ok": "2026-12-31T01:20:10Z"
     },
     {
       "id": "dg_7316dd07b7cb8c9a",
@@ -337,6 +337,41 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-30T14:01:11Z"
+    },
+    {
+      "id": "dg_5d016601f249d79b",
+      "type": "tv",
+      "name": "All Elite Wrestling: Collision - PLAYFy TV+ HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1280x720 4.00Mbps\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8",
+        "title": "All Elite Wrestling: Collision - PLAYFy TV+ HD 1280x720 4.00Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Origin": "https://gooz.aapmains.net"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_3c2589a4b2846b86",
@@ -1013,29 +1048,6 @@
       "last_ok": "2026-12-29T18:56:59Z"
     },
     {
-      "id": "dg_271840a381e4e5a0",
-      "type": "tv",
-      "name": "Fulham vs Arsenal - beIN SPORTS 1 AR",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-        "title": "Fulham vs Arsenal - beIN SPORTS 1 AR\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:40Z"
-    },
-    {
       "id": "dg_4937e50f2b4dd1ab",
       "type": "tv",
       "name": "International League T20 - SandBrix HD",
@@ -1214,29 +1226,6 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:39Z"
-    },
-    {
-      "id": "dg_46b00b936669a663",
-      "type": "tv",
-      "name": "Ipswich Town vs Chelsea - Use Mediaflow proxy or Xtra subscription.",
-      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://stremverse1.alwaysdata.net/",
-        "title": "Ipswich Town vs Chelsea - Use Mediaflow proxy or Xtra subscription.\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": true
-        }
-      },
-      "qualities": [],
-      "is_m3u8": false,
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
@@ -1638,7 +1627,7 @@
       "id": "dg_e053461db7ceb770",
       "type": "tv",
       "name": "NBA - 5Sport FHD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1655,13 +1644,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:41Z"
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_c618f17a10cff7e8",
       "type": "tv",
       "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1678,13 +1667,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:41Z"
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_a79c47d6cf3e1948",
       "type": "tv",
       "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1701,13 +1690,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:41Z"
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_64a18d2b9b47d63c",
       "type": "tv",
       "name": "NBA - 5Sport FHD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1724,13 +1713,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:41Z"
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_c532d7a6b2b21c12",
       "type": "tv",
       "name": "NBA - 5Sport FHD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1772,7 +1761,292 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:41Z"
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_ac371b22fea9302e",
+      "type": "tv",
+      "name": "NBA - 5Sport LIVE (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
+        "title": "NBA - 5Sport LIVE (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_3d3c818269bbbc6e",
+      "type": "tv",
+      "name": "NBA - 5Sport LIVE (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
+        "title": "NBA - 5Sport LIVE (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_55f69b4780e7d608",
+      "type": "tv",
+      "name": "NBA - 5Sport LIVE (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=928000&audioId=1&videoId=12",
+        "title": "NBA - 5Sport LIVE (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_bd3683d319057c05",
+      "type": "tv",
+      "name": "NBA - 5Sport LIVE (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=2928000&audioId=1&videoId=4",
+        "title": "NBA - 5Sport LIVE (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_70efcf2f4881d789",
+      "type": "tv",
+      "name": "NBA - 5Sport LIVE (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+        "title": "NBA - 5Sport LIVE (Auto) 960x540 928kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "960x540",
+          "bandwidth": 928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "960x540",
+          "bandwidth": 1928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 2928000,
+          "codecs": "avc1.640020,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 4928000,
+          "codecs": "avc1.64002a,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_d624dfcea6614e5f",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.59/hls/QAQAQAA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:10Z"
+    },
+    {
+      "id": "dg_8711b952cffbc349",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:10Z"
+    },
+    {
+      "id": "dg_a31b10ea216d4a2c",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.50/hls/QAQAQAAA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:10Z"
+    },
+    {
+      "id": "dg_f0cf322983a98bae",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_c4d12f5abfe0247d",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_a69d1a31da81c277",
@@ -1958,6 +2232,75 @@
       "last_ok": "2026-12-30T21:36:40Z"
     },
     {
+      "id": "dg_46b00b936669a663",
+      "type": "tv",
+      "name": "NBA - Use Mediaflow proxy or Xtra subscription.",
+      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://stremverse1.alwaysdata.net/",
+        "title": "NBA - Use Mediaflow proxy or Xtra subscription.\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      "qualities": [],
+      "is_m3u8": false,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_19209787320df5a2",
+      "type": "tv",
+      "name": "NBA FHD (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/1080p_stream.m3u8",
+        "title": "NBA FHD (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_9d75394600a724de",
+      "type": "tv",
+      "name": "NBA FHD (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/1080p_stream.m3u8",
+        "title": "NBA FHD (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
       "id": "dg_7d873cd2daf5f3a9",
       "type": "tv",
       "name": "NBA FHD (2) (1080p)",
@@ -2004,6 +2347,52 @@
       "last_ok": "2026-12-30T21:36:40Z"
     },
     {
+      "id": "dg_2b6875bd9fec2cc8",
+      "type": "tv",
+      "name": "NBA FHD (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/360p_stream.m3u8",
+        "title": "NBA FHD (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_7d819a700637cc02",
+      "type": "tv",
+      "name": "NBA FHD (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/360p_stream.m3u8",
+        "title": "NBA FHD (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
       "id": "dg_667d8ca4a825900f",
       "type": "tv",
       "name": "NBA FHD (2) (360p)",
@@ -2048,6 +2437,52 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-30T21:36:40Z"
+    },
+    {
+      "id": "dg_dd9757bb1229aebc",
+      "type": "tv",
+      "name": "NBA FHD (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/720p_stream.m3u8",
+        "title": "NBA FHD (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_3f310b096c6c45ea",
+      "type": "tv",
+      "name": "NBA FHD (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/eO1AbA3pBiyBN7rnR88J8g/1799284742/d01241e9fd2bc2d65dbf6d74cca02f89/720p_stream.m3u8",
+        "title": "NBA FHD (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_125fedcf55900667",
@@ -2516,6 +2951,29 @@
       "last_ok": "2026-12-30T14:01:10Z"
     },
     {
+      "id": "dg_271840a381e4e5a0",
+      "type": "tv",
+      "name": "Premier League - beIN SPORTS 1 AR",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+        "title": "Premier League - beIN SPORTS 1 AR\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
       "id": "dg_b7140fe4ea877f08",
       "type": "tv",
       "name": "Premier League - PEACOCK HD",
@@ -2555,6 +3013,190 @@
       ],
       "is_m3u8": true,
       "last_ok": "2026-12-30T21:36:39Z"
+    },
+    {
+      "id": "dg_94fca07c920ee2f2",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/1080p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_cd91545e04dbf1f2",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/1080p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_b9d71eff2ccf0d61",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/360p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_68057c2682581473",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/360p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_39e035436c04aaec",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/720p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_bc0817faba097411",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/CFQZG_ZidSxQhmMhKR28vw/1799284772/a7a17d6b994f02a80aebd69435266b58/720p_stream.m3u8",
+        "title": "Premier League - SKY GOLF (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:13Z"
+    },
+    {
+      "id": "dg_0f5abd9ddf09a32f",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_32bc766d677c0591",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_52aec002ab390f41",
@@ -2603,6 +3245,52 @@
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
+      "id": "dg_fed977e80c368f14",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_0d5cf16255cf4d2c",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
       "id": "dg_3ad09df884bedc3d",
       "type": "tv",
       "name": "Premier League - SKY PREMIER LEAGUE (2) (360p)",
@@ -2647,6 +3335,52 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-30T21:36:39Z"
+    },
+    {
+      "id": "dg_1eadee116a066f13",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_a10b5675baa8c661",
+      "type": "tv",
+      "name": "Premier League - SKY PREMIER LEAGUE (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/xRoZQTUBv1nvPBlNfVu-eg/1799284754/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Premier League - SKY PREMIER LEAGUE (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_463a9a5a1c53753f",
@@ -2695,6 +3429,52 @@
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
+      "id": "dg_aebb4d77dd5cb46a",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_4693bbef18b60523",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
       "id": "dg_132c02d8cfc26c03",
       "type": "tv",
       "name": "Premier League - SKY SPORTS FHD (1080p)",
@@ -2741,6 +3521,52 @@
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
+      "id": "dg_2c0870fcbf32b9c4",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_a3c846a6f392e417",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
       "id": "dg_06f08cb3ae625f98",
       "type": "tv",
       "name": "Premier League - SKY SPORTS FHD (360p)",
@@ -2785,6 +3611,52 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-30T21:36:39Z"
+    },
+    {
+      "id": "dg_dcf963ea57620a99",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
+    },
+    {
+      "id": "dg_ea4e710edc562d49",
+      "type": "tv",
+      "name": "Premier League - SKY SPORTS FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/Cl5Lr1GvdRPinY939MywSg/1799284755/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Premier League - SKY SPORTS FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_f1a7d6a810bb21e5",
@@ -4546,58 +5418,10 @@
       "is_m3u8": true
     },
     {
-      "id": "dg_747a3759b523b900",
-      "type": "tv",
-      "name": "Crystal Palace vs Bournemouth - SKY GOLF (2) (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 4 640x360 900kbps\nLast checked: 2026-12-30 21:36 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": true,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=j-JGbfyAoLCai3rRRNyDhg&e=2085609949&scheme=https",
-        "title": "Crystal Palace vs Bournemouth - SKY GOLF (2) (Auto) 640x360 900kbps\nstremverse [may expire]",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "640x360",
-          "bandwidth": 900000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 900000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:40Z"
-    },
-    {
       "id": "dg_e76a3490c292b276",
       "type": "tv",
       "name": "NBA FHD (2) (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4651,13 +5475,73 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:40Z"
+      "last_ok": "2026-12-31T01:20:11Z"
+    },
+    {
+      "id": "dg_747a3759b523b900",
+      "type": "tv",
+      "name": "Premier League - SKY GOLF (2) (Auto)",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 900kbps\nLast checked: 2026-12-31 01:20 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": true,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8?s=j-JGbfyAoLCai3rRRNyDhg&e=2085609949&scheme=https",
+        "title": "Premier League - SKY GOLF (2) (Auto) 640x360 900kbps\nstremverse [may expire]",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 900000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 900000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 6500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 6500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2026-12-31T01:20:12Z"
     },
     {
       "id": "dg_e4e2ae5ce5a0600f",
       "type": "tv",
       "name": "Premier League - SKY PREMIER LEAGUE (2) (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4711,13 +5595,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:39Z"
+      "last_ok": "2026-12-31T01:20:11Z"
     },
     {
       "id": "dg_edd81811291ecb89",
       "type": "tv",
       "name": "Premier League - SKY SPORTS FHD (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-30 21:36 UTC",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 01:20 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4771,7 +5655,7 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-30T21:36:39Z"
+      "last_ok": "2026-12-31T01:20:11Z"
     }
   ]
 }
