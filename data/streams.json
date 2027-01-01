@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-31T21:58:15Z",
+    "generated": "2027-01-01T02:28:44Z",
     "source": "scrape_live.py",
-    "count": 264,
+    "count": 313,
     "ephemeral_count": 2,
-    "verified_now": 104
+    "verified_now": 101
   },
   "items": [
     {
@@ -134,7 +134,7 @@
       "id": "dg_be87f945d65653dd",
       "type": "tv",
       "name": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
-      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "highfly-sports"
@@ -151,13 +151,13 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_8a1f00a9a4069db4",
       "type": "tv",
-      "name": "\ud83d\udd34 LIVE: Denver Nuggets vs. Minnesota Timberwolves - Sign in required",
-      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "name": "\ud83d\udd34 LIVE: Los Angeles Lakers vs. New Orleans Pelicans - Sign in required",
+      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "nuviosports"
@@ -166,7 +166,7 @@
       "addon": "nuviosports",
       "stream": {
         "url": "https://nuviosports.xyz/configure",
-        "title": "\ud83d\udd34 LIVE: Denver Nuggets vs. Minnesota Timberwolves - Sign in required\nnuviosports",
+        "title": "\ud83d\udd34 LIVE: Los Angeles Lakers vs. New Orleans Pelicans - Sign in required\nnuviosports",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -174,7 +174,7 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2026-12-31T21:58:11Z"
+      "last_ok": "2027-01-01T02:28:40Z"
     },
     {
       "id": "dg_8a5e6ddb1c1a9df8",
@@ -675,6 +675,60 @@
       "last_ok": "2026-12-08T13:00:41Z"
     },
     {
+      "id": "dg_bb7d7a76acface9a",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_fead9d86e008116f",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
       "id": "dg_528740753bfe364d",
       "type": "tv",
       "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (1080p)",
@@ -729,6 +783,60 @@
       "last_ok": "2026-12-31T21:58:15Z"
     },
     {
+      "id": "dg_d4b8131a8cd19942",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_9389bf3a1cb6d629",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
       "id": "dg_ae16e5a5a056ad8e",
       "type": "tv",
       "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (360p)",
@@ -781,6 +889,60 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:15Z"
+    },
+    {
+      "id": "dg_ce13e37579a10b51",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_6ac1d9d4161d0597",
+      "type": "tv",
+      "name": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/FklA9vcwjyarmu1bQt1MPQ/1799375265/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Brisbane Heat vs Hobart Hurricanes - SKY CRICKET - AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_a7de27d572ceab00",
@@ -892,6 +1054,53 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-29T18:56:57Z"
+    },
+    {
+      "id": "dg_df5eb637e5bf8dc5",
+      "type": "tv",
+      "name": "Cincinnati Bengals vs Baltimore Ravens - PLAYFy TV+ HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 3 854x480 2.50Mbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://chatgpt.hereisman.net/playlist/63797/load-playlist?&.m3u8",
+        "title": "Cincinnati Bengals vs Baltimore Ravens - PLAYFy TV+ HD 854x480 2.50Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Origin": "https://gooz.aapmains.net"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "854x480",
+          "bandwidth": 2500000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 10000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:40Z"
     },
     {
       "id": "dg_53a3dd136214ba44",
@@ -1112,7 +1321,7 @@
       "id": "dg_db7a96efc3530380",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - AQ (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1129,13 +1338,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_a69a21fe3ccf23a4",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - AQ (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1920x1080 9.93Mbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1920x1080 9.33Mbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1144,7 +1353,7 @@
       "addon": "stremverse",
       "stream": {
         "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-        "title": "D3 T20 Trophy - T SPORTS - AQ (Auto) 1920x1080 9.93Mbps\nstremverse",
+        "title": "D3 T20 Trophy - T SPORTS - AQ (Auto) 1920x1080 9.33Mbps\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -1153,19 +1362,19 @@
       "qualities": [
         {
           "resolution": "1920x1080",
-          "bandwidth": 9930000,
+          "bandwidth": 9330000,
           "codecs": "avc1.640029,mp4a.40.2",
           "frame_rate": "24.000"
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_954f5acbf375fa2f",
       "type": "tv",
       "name": "D3 T20 Trophy - T SPORTS - LQ",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1182,7 +1391,7 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_d54ce052c9067ff2",
@@ -1775,7 +1984,7 @@
       "id": "dg_cbbb01c7e05510f2",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - EUROSPORT HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1792,13 +2001,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_01a612fca938fab3",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - EUROSPORT HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1815,13 +2024,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_1ff5e90ae8c99c05",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - EUROSPORT HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 2 854x480 800kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 2 854x480 800kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1851,13 +2060,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_f7518592ec470fae",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (144p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1874,13 +2083,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_6d221a95ba520d45",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (240p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1897,13 +2106,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_88192c0338868eba",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1920,13 +2129,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_5b397c2190fedce7",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1943,13 +2152,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_2511516c952bce31",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1966,13 +2175,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_ecec4909c25345b5",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2020,7 +2229,61 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_44a16d194df56f09",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_262b881bab0cbb28",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/1080p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_0c19ea661e46fd2b",
@@ -2077,6 +2340,60 @@
       "last_ok": "2026-12-31T21:58:14Z"
     },
     {
+      "id": "dg_e09e6f4957e786b3",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_d83a9ba2c12d523d",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
       "id": "dg_12aea82eb0ef2e76",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (360p)",
@@ -2129,6 +2446,60 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:14Z"
+    },
+    {
+      "id": "dg_de936dbda017a68e",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_c0764f3cb1cd5698",
+      "type": "tv",
+      "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-343.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/dCkh2U43jU1_PUWo31nyXg/1799375262/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_4f82c73e11e51210",
@@ -2188,7 +2559,7 @@
       "id": "dg_6d8350c2c013a59a",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (144p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2205,13 +2576,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_c4138f90948843a7",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (240p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2228,13 +2599,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_71064f7c9738c509",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2251,13 +2622,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_f75cf77be0e9ffb8",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2274,13 +2645,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_47e932b9d4b188e9",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2297,13 +2668,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_5596a55737f87dcd",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2351,13 +2722,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_6502494f4624450d",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (100p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2374,13 +2745,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_d2d97689f775b410",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (200p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2397,13 +2768,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_c5c89d6dc12001e6",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (350p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2420,13 +2791,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_cc3dea3937e34986",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2443,13 +2814,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_e084f414906214c8",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2466,13 +2837,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_4c2629d95f91a09b",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2532,36 +2903,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
-    },
-    {
-      "id": "dg_2b4c08dd6d5f1ba9",
-      "type": "tv",
-      "name": "Millwall vs Wolverhampton - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
-        "title": "Millwall vs Wolverhampton - CRICFy LIVE (Sub-stream)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
     },
     {
       "id": "dg_27df7e8dddbbfffb",
       "type": "tv",
       "name": "Millwall vs Wolverhampton - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2578,13 +2926,196 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:15Z"
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_2b4c08dd6d5f1ba9",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
+        "title": "Millwall vs Wolverhampton - CRICFy LIVE (Sub-stream)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_a69d1a31da81c277",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - PLAYFy TV+ HD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
+        "title": "Millwall vs Wolverhampton - PLAYFy TV+ HD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_12dc11527d846ae9",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - PLAYFy TV+ HD (270p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
+        "title": "Millwall vs Wolverhampton - PLAYFy TV+ HD (270p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_3ff1e646968ac4e5",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - PLAYFy TV+ HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
+        "title": "Millwall vs Wolverhampton - PLAYFy TV+ HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_218c104f95f5063a",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - PLAYFy TV+ HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
+        "title": "Millwall vs Wolverhampton - PLAYFy TV+ HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_ffd920645d7d1a26",
+      "type": "tv",
+      "name": "Millwall vs Wolverhampton - PLAYFy TV+ HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+        "title": "Millwall vs Wolverhampton - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "480x270",
+          "bandwidth": 148591,
+          "codecs": "mp4a.40.2,avc1.4D4015",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 330693,
+          "codecs": "mp4a.40.2,avc1.4D401E",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 751983,
+          "codecs": "mp4a.40.2,avc1.64001F",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2336265,
+          "codecs": "mp4a.40.2,avc1.640032",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_e053461db7ceb770",
       "type": "tv",
       "name": "NBA - 5Sport FHD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2601,13 +3132,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_c618f17a10cff7e8",
       "type": "tv",
       "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2624,13 +3155,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_a79c47d6cf3e1948",
       "type": "tv",
       "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2647,13 +3178,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_64a18d2b9b47d63c",
       "type": "tv",
       "name": "NBA - 5Sport FHD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2670,13 +3201,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_c532d7a6b2b21c12",
       "type": "tv",
       "name": "NBA - 5Sport FHD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -2718,7 +3249,94 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_58d1dc7fa94ea141",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/video_1080/media.m3u8",
+        "title": "NBA - HD QUALITY  (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_774511b6b87fe8b8",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/video_1080/media.m3u8",
+        "title": "NBA - HD QUALITY  (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_d0fa829880071cad",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/video_1080/media.m3u8",
+        "title": "NBA - HD QUALITY  (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_c025ca9e8e3de466",
@@ -2775,6 +3393,93 @@
       "last_ok": "2026-12-31T21:58:12Z"
     },
     {
+      "id": "dg_8b66a5e42ebf5804",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/video_360/media.m3u8",
+        "title": "NBA - HD QUALITY  (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_4c1f719baf3aa009",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/video_360/media.m3u8",
+        "title": "NBA - HD QUALITY  (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_ef0ff01f1a97e456",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/video_360/media.m3u8",
+        "title": "NBA - HD QUALITY  (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
       "id": "dg_f2e19cb194a220dc",
       "type": "tv",
       "name": "NBA - HD QUALITY  (360p)",
@@ -2827,6 +3532,93 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:12Z"
+    },
+    {
+      "id": "dg_81bf9c3a37c53678",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/video_480/media.m3u8",
+        "title": "NBA - HD QUALITY  (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_df3417880b00340b",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/video_480/media.m3u8",
+        "title": "NBA - HD QUALITY  (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_c5a19e975bda8c20",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/video_480/media.m3u8",
+        "title": "NBA - HD QUALITY  (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_e329d0c0c813a629",
@@ -2883,6 +3675,93 @@
       "last_ok": "2026-12-31T21:58:13Z"
     },
     {
+      "id": "dg_000877f0856e3a1a",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/video_720/media.m3u8",
+        "title": "NBA - HD QUALITY  (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_9c4cbed0854c74e6",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/video_720/media.m3u8",
+        "title": "NBA - HD QUALITY  (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_3d9a2894f3bfa2b5",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/video_720/media.m3u8",
+        "title": "NBA - HD QUALITY  (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
       "id": "dg_bc8eda4a4b152391",
       "type": "tv",
       "name": "NBA - HD QUALITY  (720p)",
@@ -2935,6 +3814,168 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:13Z"
+    },
+    {
+      "id": "dg_3b45e2d8fb676beb",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
+        "title": "NBA - HD QUALITY  (Auto) 640x360 652kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 652000,
+          "codecs": "avc1.4d401e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "852x480",
+          "bandwidth": 914000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 1176000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2225000,
+          "codecs": "avc1.640028,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_c9686e47e5c6c319",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
+        "title": "NBA - HD QUALITY  (Auto) 640x360 652kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 652000,
+          "codecs": "avc1.4d401e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "852x480",
+          "bandwidth": 914000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 1176000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2225000,
+          "codecs": "avc1.640028,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_cffec02620b66c43",
+      "type": "tv",
+      "name": "NBA - HD QUALITY  (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
+        "title": "NBA - HD QUALITY  (Auto) 640x360 652kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 652000,
+          "codecs": "avc1.4d401e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "852x480",
+          "bandwidth": 914000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 1176000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2225000,
+          "codecs": "avc1.640028,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_cf1869af2ca28c28",
@@ -3039,6 +4080,146 @@
       ],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:12Z"
+    },
+    {
+      "id": "dg_b52af1a059b1067b",
+      "type": "tv",
+      "name": "NBA - HD SERVER  (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_1080/media.m3u8",
+        "title": "NBA - HD SERVER  (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_84c6c700d7a98f0c",
+      "type": "tv",
+      "name": "NBA - HD SERVER  (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_360/media.m3u8",
+        "title": "NBA - HD SERVER  (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_96954e206b3b0ed7",
+      "type": "tv",
+      "name": "NBA - HD SERVER  (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_480/media.m3u8",
+        "title": "NBA - HD SERVER  (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_6cc77f2d21e427e3",
+      "type": "tv",
+      "name": "NBA - HD SERVER  (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_720/media.m3u8",
+        "title": "NBA - HD SERVER  (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_0b04bb555349aed5",
+      "type": "tv",
+      "name": "NBA - HD SERVER  (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
+        "title": "NBA - HD SERVER  (Auto) 640x360 652kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 652000,
+          "codecs": "avc1.4d401e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "852x480",
+          "bandwidth": 914000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 1176000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2225000,
+          "codecs": "avc1.640028,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_06b6cc9f66467548",
@@ -3165,6 +4346,93 @@
       ],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:12Z"
+    },
+    {
+      "id": "dg_4811552d8bfecc5b",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.41/hls/OPPPA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:40Z"
+    },
+    {
+      "id": "dg_a63d04c7a8d97f11",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.44/hls/OPPPAA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_fe072d07b03812f0",
+      "type": "tv",
+      "name": "NBA - LOW QUALITY",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
+        "title": "NBA - LOW QUALITY\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_c84338321f7caa9f",
@@ -3428,6 +4696,111 @@
       "last_ok": "2026-12-31T01:20:12Z"
     },
     {
+      "id": "dg_9b9afa642ba55e13",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1280x720 4.00Mbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://chatgpt.hereisman.net/playlist/63816/load-playlist?&.m3u8",
+        "title": "NBA - PLAYFy TV+ HD 1280x720 4.00Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Origin": "https://gooz.aapmains.net"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:40Z"
+    },
+    {
+      "id": "dg_afbb8f424100883b",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1280x720 4.00Mbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://chatgpt.hereisman.net/playlist/63808/load-playlist?&.m3u8",
+        "title": "NBA - PLAYFy TV+ HD 1280x720 4.00Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Origin": "https://gooz.aapmains.net"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_0d146b4d5934e869",
+      "type": "tv",
+      "name": "NBA - PLAYFy TV+ HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1280x720 4.00Mbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://chatgpt.hereisman.net/playlist/63809/load-playlist?&.m3u8",
+        "title": "NBA - PLAYFy TV+ HD 1280x720 4.00Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Origin": "https://gooz.aapmains.net"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
       "id": "dg_76414a8ca1165b6a",
       "type": "tv",
       "name": "NBA - PLAYFy TV+ HD",
@@ -3525,87 +4898,6 @@
       "last_ok": "2026-12-31T21:58:12Z"
     },
     {
-      "id": "dg_a69d1a31da81c277",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (1080p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_b52af1a059b1067b",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_1080/media.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (1080p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_12dc11527d846ae9",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (270p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (270p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
       "id": "dg_09fc638fa9a843f5",
       "type": "tv",
       "name": "NBA - PLAYFy TV+ HD (360p)",
@@ -3619,87 +4911,6 @@
       "stream": {
         "url": "https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/video_360/media.m3u8",
         "title": "NBA - PLAYFy TV+ HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_84c6c700d7a98f0c",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_360/media.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_3ff1e646968ac4e5",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_96954e206b3b0ed7",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_480/media.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (480p)\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
@@ -3741,33 +4952,6 @@
       "last_ok": "2026-12-31T21:58:12Z"
     },
     {
-      "id": "dg_6cc77f2d21e427e3",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/video_720/media.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
       "id": "dg_e4a6c627ea1d3b33",
       "type": "tv",
       "name": "NBA - PLAYFy TV+ HD (720p)",
@@ -3791,85 +4975,6 @@
         }
       },
       "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_218c104f95f5063a",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
-    },
-    {
-      "id": "dg_0b04bb555349aed5",
-      "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
-        "title": "NBA - PLAYFy TV+ HD (Auto) 640x360 652kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "640x360",
-          "bandwidth": 652000,
-          "codecs": "avc1.4d401e,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "852x480",
-          "bandwidth": 914000,
-          "codecs": "avc1.4d401f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 1176000,
-          "codecs": "avc1.4d401f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 2225000,
-          "codecs": "avc1.640028,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:12Z"
     },
@@ -3926,10 +5031,10 @@
       "last_ok": "2026-12-31T21:58:12Z"
     },
     {
-      "id": "dg_ffd920645d7d1a26",
+      "id": "dg_1413290b9d8e9368",
       "type": "tv",
-      "name": "NBA - PLAYFy TV+ HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "name": "NBA - SD SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -3937,51 +5042,28 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-        "title": "NBA - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
+        "url": "http://193.47.62.41/hls/OPPP.m3u8",
+        "title": "NBA - SD SERVER\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
             "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
             }
           }
         }
       },
-      "qualities": [
-        {
-          "resolution": "480x270",
-          "bandwidth": 148591,
-          "codecs": "mp4a.40.2,avc1.4D4015",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 330693,
-          "codecs": "mp4a.40.2,avc1.4D401E",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 751983,
-          "codecs": "mp4a.40.2,avc1.64001F",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 2336265,
-          "codecs": "mp4a.40.2,avc1.640032",
-          "frame_rate": null
-        }
-      ],
+      "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:12Z"
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_ccebbd306896b1c5",
       "type": "tv",
       "name": "NBA - SK LIVE",
-      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -3998,7 +5080,105 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:13Z"
+      "last_ok": "2027-01-01T02:28:40Z"
+    },
+    {
+      "id": "dg_46b00b936669a663",
+      "type": "tv",
+      "name": "NBA - Use Mediaflow proxy or Xtra subscription.",
+      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://stremverse1.alwaysdata.net/",
+        "title": "NBA - Use Mediaflow proxy or Xtra subscription.\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      "qualities": [],
+      "is_m3u8": false,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_a3da168fef9f4286",
+      "type": "tv",
+      "name": "NBA FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/video_1080/media.m3u8",
+        "title": "NBA FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_1348d3ff24b86d6e",
+      "type": "tv",
+      "name": "NBA FHD (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/1080p_stream.m3u8",
+        "title": "NBA FHD (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_eb15a4127f8fbd11",
+      "type": "tv",
+      "name": "NBA FHD (2) (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/1080p_stream.m3u8",
+        "title": "NBA FHD (2) (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_65d827d219c517f9",
@@ -4185,6 +5365,52 @@
       "last_ok": "2026-12-30T21:36:40Z"
     },
     {
+      "id": "dg_6cda8a5b3b1aac39",
+      "type": "tv",
+      "name": "NBA FHD (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/360p_stream.m3u8",
+        "title": "NBA FHD (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_88b8c5c01763dae8",
+      "type": "tv",
+      "name": "NBA FHD (2) (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/360p_stream.m3u8",
+        "title": "NBA FHD (2) (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
       "id": "dg_5d589dcf090f0484",
       "type": "tv",
       "name": "NBA FHD (2) (360p)",
@@ -4367,6 +5593,52 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-30T21:36:40Z"
+    },
+    {
+      "id": "dg_2fe5139f88dc1039",
+      "type": "tv",
+      "name": "NBA FHD (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/720p_stream.m3u8",
+        "title": "NBA FHD (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_50915f5a2d418b93",
+      "type": "tv",
+      "name": "NBA FHD (2) (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-330.m9.rutube.ru/AkQWfJ0Y8rRDv4uAunCOnA/1799375249/d01241e9fd2bc2d65dbf6d74cca02f89/720p_stream.m3u8",
+        "title": "NBA FHD (2) (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_393859a4157b1043",
@@ -4553,6 +5825,147 @@
       "last_ok": "2026-12-30T21:36:40Z"
     },
     {
+      "id": "dg_c2b3c32b567bc0cf",
+      "type": "tv",
+      "name": "NBA FHD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/video_360/media.m3u8",
+        "title": "NBA FHD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_127a9fda9276c786",
+      "type": "tv",
+      "name": "NBA FHD (480p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/video_480/media.m3u8",
+        "title": "NBA FHD (480p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:44Z"
+    },
+    {
+      "id": "dg_5c94d0b3bf37f20a",
+      "type": "tv",
+      "name": "NBA FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/video_720/media.m3u8",
+        "title": "NBA FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
+      "id": "dg_5ef322368c4371f1",
+      "type": "tv",
+      "name": "NBA FHD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 4 640x360 652kbps\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8",
+        "title": "NBA FHD (Auto) 640x360 652kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 652000,
+          "codecs": "avc1.4d401e,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "852x480",
+          "bandwidth": 914000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 1176000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2225000,
+          "codecs": "avc1.640028,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:43Z"
+    },
+    {
       "id": "dg_b036e8a0b31ced85",
       "type": "tv",
       "name": "NBA LIVE (720p)",
@@ -4616,10 +6029,10 @@
       "last_ok": "2026-12-31T21:58:12Z"
     },
     {
-      "id": "dg_46b00b936669a663",
+      "id": "dg_d1c4763335ca4829",
       "type": "tv",
-      "name": "NCAA Division FBS - Use Mediaflow proxy or Xtra subscription.",
-      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "name": "NCAA Division FBS - CFB HD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 1 1280x720 4.00Mbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4627,22 +6040,63 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://stremverse1.alwaysdata.net/",
-        "title": "NCAA Division FBS - Use Mediaflow proxy or Xtra subscription.\nstremverse",
+        "url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist?&.m3u8",
+        "title": "NCAA Division FBS - CFB HD 1280x720 4.00Mbps\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
-          "notWebReady": true
+          "proxyHeaders": {
+            "request": {
+              "Referer": "https://gooz.aapmains.net",
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 4000000,
+          "codecs": "avc1.4d401f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_d2b85d3857bacb58",
+      "type": "tv",
+      "name": "NCAA Division FBS - SD SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.59/hls/J888.m3u8",
+        "title": "NCAA Division FBS - SD SERVER\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
+              "Origin": "http://www.fawanews.sc",
+              "Referer": "http://www.fawanews.sc/"
+            }
+          }
         }
       },
       "qualities": [],
-      "is_m3u8": false,
-      "last_ok": "2026-12-31T21:58:11Z"
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_ac371b22fea9302e",
       "type": "tv",
       "name": "NFL - 5Sport LIVE (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4659,36 +6113,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
-    },
-    {
-      "id": "dg_3d3c818269bbbc6e",
-      "type": "tv",
-      "name": "NFL - 5Sport LIVE (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
-        "title": "NFL - 5Sport LIVE (540p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_55f69b4780e7d608",
       "type": "tv",
       "name": "NFL - 5Sport LIVE (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4705,13 +6136,36 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:42Z"
+    },
+    {
+      "id": "dg_3d3c818269bbbc6e",
+      "type": "tv",
+      "name": "NFL - 5Sport LIVE (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
+        "title": "NFL - 5Sport LIVE (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_bd3683d319057c05",
       "type": "tv",
       "name": "NFL - 5Sport LIVE (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4728,13 +6182,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:42Z"
     },
     {
       "id": "dg_70efcf2f4881d789",
       "type": "tv",
       "name": "NFL - 5Sport LIVE (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -4776,7 +6230,36 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:41Z"
+    },
+    {
+      "id": "dg_4951a72f9b92c748",
+      "type": "tv",
+      "name": "NFL FHD",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-01 02:28 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.55/hls/NNNN.m3u8",
+        "title": "NFL FHD\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
+              "Origin": "http://www.fawanews.sc",
+              "Referer": "http://www.fawanews.sc/"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-01T02:28:41Z"
     },
     {
       "id": "dg_de7afd016bd08d48",
@@ -7284,7 +8767,7 @@
       "id": "dg_59778cc4c3fd88eb",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -7342,13 +8825,13 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:14Z"
+      "last_ok": "2027-01-01T02:28:43Z"
     },
     {
       "id": "dg_e76a3490c292b276",
       "type": "tv",
       "name": "NBA FHD (2) (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2026-12-31 21:58 UTC",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2027-01-01 02:28 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -7402,7 +8885,7 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2026-12-31T21:58:13Z"
+      "last_ok": "2027-01-01T02:28:41Z"
     }
   ]
 }
