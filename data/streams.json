@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2027-01-02T03:40:38Z",
+    "generated": "2027-01-02T10:51:12Z",
     "source": "scrape_live.py",
-    "count": 476,
+    "count": 498,
     "ephemeral_count": 2,
-    "verified_now": 123
+    "verified_now": 61
   },
   "items": [
     {
@@ -134,7 +134,7 @@
       "id": "dg_be87f945d65653dd",
       "type": "tv",
       "name": "(FHD) : TSN 1 - We have updated our free addon to improve service quality.\nPlease visit sports.highfly.to/configure\nto get a new addon link.",
-      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: highfly-sports\nChecked OK\ntext/html\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "highfly-sports"
@@ -151,13 +151,13 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:13Z"
     },
     {
       "id": "dg_8a1f00a9a4069db4",
       "type": "tv",
-      "name": "\ud83d\udd34 LIVE: Boston Celtics vs. Utah Jazz - Sign in required",
-      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "name": "\ud83d\udd34 LIVE: Biathlon World Cup Men's 10 km Sprint - Pokljuka - Sign in required",
+      "description": "Source: nuviosports\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "nuviosports"
@@ -166,7 +166,7 @@
       "addon": "nuviosports",
       "stream": {
         "url": "https://nuviosports.xyz/configure",
-        "title": "\ud83d\udd34 LIVE: Boston Celtics vs. Utah Jazz - Sign in required\nnuviosports",
+        "title": "\ud83d\udd34 LIVE: Biathlon World Cup Men's 10 km Sprint - Pokljuka - Sign in required\nnuviosports",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -174,7 +174,30 @@
       },
       "qualities": [],
       "is_m3u8": false,
-      "last_ok": "2027-01-02T03:40:33Z"
+      "last_ok": "2027-01-02T10:50:11Z"
+    },
+    {
+      "id": "dg_46b00b936669a663",
+      "type": "tv",
+      "name": "A-League Men - Use Mediaflow proxy or Xtra subscription.",
+      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://stremverse1.alwaysdata.net/",
+        "title": "A-League Men - Use Mediaflow proxy or Xtra subscription.\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": true
+        }
+      },
+      "qualities": [],
+      "is_m3u8": false,
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_8a5e6ddb1c1a9df8",
@@ -1081,6 +1104,330 @@
       "last_ok": "2027-01-02T03:40:38Z"
     },
     {
+      "id": "dg_21e85dea42e3c8da",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_d81b894927ae1def",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_418844f40cb6fd3f",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_ab1a05ecda3ba6fc",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_0f6c5c378207f662",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_073b365ba12ebad2",
+      "type": "tv",
+      "name": "Bournemouth vs Aston Villa - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/dWPdccMzUavENedwy6XSFw/1799491777/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Bournemouth vs Aston Villa - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_c55b3eef11f5ff2a",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_9f7aa60d9a004103",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/1080p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_efbbd53263383ef6",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_dd937f8252355d61",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/360p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_72db587a3b80b0a1",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-311.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_970659f55812b035",
+      "type": "tv",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-302.m9.rutube.ru/h29YTF6OOkGUOHIIZ8EUgQ/1799491750/e5bacac3b8e730791d4cab20ae81cd8f/720p_stream.m3u8",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
       "id": "dg_0309e735f6e1da97",
       "type": "tv",
       "name": "Brisbane Heat vs Hobart Hurricanes - LOW SERVER",
@@ -1625,10 +1972,10 @@
       "last_ok": "2027-01-01T18:06:57Z"
     },
     {
-      "id": "dg_6502494f4624450d",
+      "id": "dg_ccebbd306896b1c5",
       "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (100p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "name": "Cagliari vs Genoa - SK LIVE",
+      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -1636,8 +1983,8 @@
       "ephemeral": false,
       "addon": "stremverse",
       "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008-video_eng=401000.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (100p)\nstremverse",
+        "url": "https://file.genoads.com/ch1.m3u8",
+        "title": "Cagliari vs Genoa - SK LIVE\nstremverse",
         "name": "Druggo",
         "behaviorHints": {
           "notWebReady": false
@@ -1645,371 +1992,7 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_d2d97689f775b410",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (200p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=751000.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (200p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_c5c89d6dc12001e6",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (350p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1001000.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (350p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_e084f414906214c8",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=2200000.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (750p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_cc3dea3937e34986",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (750p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (750p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_4c2629d95f91a09b",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "224x100",
-          "bandwidth": 493000,
-          "codecs": "mp4a.40.2,avc1.66.30",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "448x200",
-          "bandwidth": 932000,
-          "codecs": "mp4a.40.2,avc1.66.30",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "784x350",
-          "bandwidth": 1197000,
-          "codecs": "mp4a.40.2,avc1.77.31",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "1680x750",
-          "bandwidth": 1727000,
-          "codecs": "mp4a.40.2,avc1.100.40",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": "1680x750",
-          "bandwidth": 2468000,
-          "codecs": "mp4a.40.2,avc1.100.40",
-          "frame_rate": "24"
-        },
-        {
-          "resolution": null,
-          "bandwidth": 68000,
-          "codecs": "mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": null,
-          "bandwidth": 136000,
-          "codecs": "mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_2b4c08dd6d5f1ba9",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (Sub-stream)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_27df7e8dddbbfffb",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - CRICFy LIVE (Sub-stream)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002.m3u8",
-        "title": "Cagliari vs Genoa - CRICFy LIVE (Sub-stream)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_a69d1a31da81c277",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - PLAYFy TV+ HD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
-        "title": "Cagliari vs Genoa - PLAYFy TV+ HD (1080p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_12dc11527d846ae9",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - PLAYFy TV+ HD (270p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
-        "title": "Cagliari vs Genoa - PLAYFy TV+ HD (270p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_3ff1e646968ac4e5",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - PLAYFy TV+ HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
-        "title": "Cagliari vs Genoa - PLAYFy TV+ HD (360p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_218c104f95f5063a",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - PLAYFy TV+ HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
-        "title": "Cagliari vs Genoa - PLAYFy TV+ HD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
-    },
-    {
-      "id": "dg_ffd920645d7d1a26",
-      "type": "tv",
-      "name": "Cagliari vs Genoa - PLAYFy TV+ HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
-        "title": "Cagliari vs Genoa - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "proxyHeaders": {
-            "request": {
-              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "480x270",
-          "bandwidth": 148591,
-          "codecs": "mp4a.40.2,avc1.4D4015",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 330693,
-          "codecs": "mp4a.40.2,avc1.4D401E",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 751983,
-          "codecs": "mp4a.40.2,avc1.64001F",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 2336265,
-          "codecs": "mp4a.40.2,avc1.640032",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_c9eab5e86cf43545",
@@ -3447,6 +3430,146 @@
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
+      "id": "dg_38d3229e72c61f73",
+      "type": "tv",
+      "name": "Ligue 1 - 5Sport PLUS (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
+        "title": "Ligue 1 - 5Sport PLUS (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:14Z"
+    },
+    {
+      "id": "dg_c88512a71966412e",
+      "type": "tv",
+      "name": "Ligue 1 - 5Sport PLUS (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
+        "title": "Ligue 1 - 5Sport PLUS (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:14Z"
+    },
+    {
+      "id": "dg_7931a045ecb78f21",
+      "type": "tv",
+      "name": "Ligue 1 - 5Sport PLUS (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8?bitrate=928000&audioId=1&videoId=12",
+        "title": "Ligue 1 - 5Sport PLUS (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:14Z"
+    },
+    {
+      "id": "dg_6631b1b11ce1b078",
+      "type": "tv",
+      "name": "Ligue 1 - 5Sport PLUS (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8?bitrate=2928000&audioId=1&videoId=4",
+        "title": "Ligue 1 - 5Sport PLUS (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:14Z"
+    },
+    {
+      "id": "dg_5118520556febd3b",
+      "type": "tv",
+      "name": "Ligue 1 - 5Sport PLUS (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 1280x720 2.93Mbps\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+        "title": "Ligue 1 - 5Sport PLUS (Auto) 1280x720 2.93Mbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "1280x720",
+          "bandwidth": 2928000,
+          "codecs": "avc1.640020,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "960x540",
+          "bandwidth": 1928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "960x540",
+          "bandwidth": 928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 4928000,
+          "codecs": "avc1.64002a,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:14Z"
+    },
+    {
       "id": "dg_44a16d194df56f09",
       "type": "tv",
       "name": "Melbourne Renegades vs Sydney Sixers - SKY CRICKET - AQ (1080p)",
@@ -3769,146 +3892,6 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-31T21:58:14Z"
-    },
-    {
-      "id": "dg_e053461db7ceb770",
-      "type": "tv",
-      "name": "NBA - 5Sport FHD (1080p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
-        "title": "NBA - 5Sport FHD (1080p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:34Z"
-    },
-    {
-      "id": "dg_a79c47d6cf3e1948",
-      "type": "tv",
-      "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=928000&audioId=1&videoId=12",
-        "title": "NBA - 5Sport FHD (540p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:34Z"
-    },
-    {
-      "id": "dg_c618f17a10cff7e8",
-      "type": "tv",
-      "name": "NBA - 5Sport FHD (540p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
-        "title": "NBA - 5Sport FHD (540p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:34Z"
-    },
-    {
-      "id": "dg_64a18d2b9b47d63c",
-      "type": "tv",
-      "name": "NBA - 5Sport FHD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=2928000&audioId=1&videoId=4",
-        "title": "NBA - 5Sport FHD (720p)\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:34Z"
-    },
-    {
-      "id": "dg_c532d7a6b2b21c12",
-      "type": "tv",
-      "name": "NBA - 5Sport FHD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-        "title": "NBA - 5Sport FHD (Auto) 960x540 928kbps\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "960x540",
-          "bandwidth": 928000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 4928000,
-          "codecs": "avc1.64002a,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "960x540",
-          "bandwidth": 1928000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 2928000,
-          "codecs": "avc1.640020,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:34Z"
     },
     {
       "id": "dg_214b633f14edd661",
@@ -6452,29 +6435,6 @@
       ],
       "is_m3u8": true,
       "last_ok": "2027-01-02T03:40:36Z"
-    },
-    {
-      "id": "dg_46b00b936669a663",
-      "type": "tv",
-      "name": "NBA - Use Mediaflow proxy or Xtra subscription.",
-      "description": "Source: stremverse\nChecked OK\ntext/html; charset=utf-8\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://stremverse1.alwaysdata.net/",
-        "title": "NBA - Use Mediaflow proxy or Xtra subscription.\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": true
-        }
-      },
-      "qualities": [],
-      "is_m3u8": false,
-      "last_ok": "2027-01-02T03:40:33Z"
     },
     {
       "id": "dg_a3da168fef9f4286",
@@ -10771,6 +10731,146 @@
       "last_ok": "2026-12-30T21:36:39Z"
     },
     {
+      "id": "dg_e053461db7ceb770",
+      "type": "tv",
+      "name": "Scottish Premiership - 5Sport FHD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0",
+        "title": "Scottish Premiership - 5Sport FHD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_c618f17a10cff7e8",
+      "type": "tv",
+      "name": "Scottish Premiership - 5Sport FHD (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=1928000&audioId=1&videoId=8",
+        "title": "Scottish Premiership - 5Sport FHD (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_a79c47d6cf3e1948",
+      "type": "tv",
+      "name": "Scottish Premiership - 5Sport FHD (540p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=928000&audioId=1&videoId=12",
+        "title": "Scottish Premiership - 5Sport FHD (540p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_64a18d2b9b47d63c",
+      "type": "tv",
+      "name": "Scottish Premiership - 5Sport FHD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8?bitrate=2928000&audioId=1&videoId=4",
+        "title": "Scottish Premiership - 5Sport FHD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_c532d7a6b2b21c12",
+      "type": "tv",
+      "name": "Scottish Premiership - 5Sport FHD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 960x540 928kbps\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+        "title": "Scottish Premiership - 5Sport FHD (Auto) 960x540 928kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "960x540",
+          "bandwidth": 928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 4928000,
+          "codecs": "avc1.64002a,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "960x540",
+          "bandwidth": 1928000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 2928000,
+          "codecs": "avc1.640020,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
       "id": "dg_cca05ec6e705f869",
       "type": "tv",
       "name": "Scottish Premiership - HD SERVER (Auto)",
@@ -10862,7 +10962,7 @@
       "id": "dg_cbbb01c7e05510f2",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - EUROSPORT HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -10879,13 +10979,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_01a612fca938fab3",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - EUROSPORT HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -10902,13 +11002,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_1ff5e90ae8c99c05",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - EUROSPORT HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 2 854x480 800kbps\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 2 854x480 800kbps\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -10938,13 +11038,42 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_fa175cccb231f1df",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - LOW SERVER",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "http://193.47.62.55/hls/bbbbAAAA.m3u8",
+        "title": "Sydney Thunder vs Perth Scorchers - LOW SERVER\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+              "Referer": "http://www.fawanews.sc/",
+              "Origin": "http://www.fawanews.sc"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:11Z"
     },
     {
       "id": "dg_f7518592ec470fae",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (144p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -10961,13 +11090,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_6d221a95ba520d45",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (240p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -10984,13 +11113,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_88192c0338868eba",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11007,13 +11136,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_5b397c2190fedce7",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11030,13 +11159,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_2511516c952bce31",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11053,13 +11182,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_ecec4909c25345b5",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - PTV SPORTS HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11107,30 +11236,7 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
-    },
-    {
-      "id": "dg_ccebbd306896b1c5",
-      "type": "tv",
-      "name": "Sydney Thunder vs Perth Scorchers - SK LIVE",
-      "description": "Source: stremverse\nChecked OK\napplication/javascript\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": false,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://file.genoads.com/ch1.m3u8",
-        "title": "Sydney Thunder vs Perth Scorchers - SK LIVE\nstremverse",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:37Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_cfd1a79a549bce42",
@@ -11457,10 +11563,118 @@
       "last_ok": "2027-01-01T23:31:11Z"
     },
     {
+      "id": "dg_0edb8b5fe66a36c5",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/HxcBhWTT5k-E45C9Ri-EHg/1799491747/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_d6d4d1c62ea67a1f",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/HxcBhWTT5k-E45C9Ri-EHg/1799491747/7c13a51576b9ff2601f08f5d57dd5169/360p_stream.m3u8",
+        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_dc99f7409451998d",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-3-3121.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/HxcBhWTT5k-E45C9Ri-EHg/1799491747/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_092f7b68b74b29d2",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://river-1.rutube.ru/stream/genetta-405.ntv.rutube.ru/HxcBhWTT5k-E45C9Ri-EHg/1799491747/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8",
+        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
       "id": "dg_6d8350c2c013a59a",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (144p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11477,13 +11691,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_c4138f90948843a7",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (240p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11500,13 +11714,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_71064f7c9738c509",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (360p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11523,13 +11737,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_f75cf77be0e9ffb8",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (480p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11546,13 +11760,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_47e932b9d4b188e9",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (720p)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11569,13 +11783,13 @@
       },
       "qualities": [],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_5596a55737f87dcd",
       "type": "tv",
       "name": "Sydney Thunder vs Perth Scorchers - TEN SPORTS HD (Auto)",
-      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-02 03:40 UTC",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 5 1280x720 3.85Mbps\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -11623,7 +11837,7 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_8e5716dd89f45126",
@@ -12117,6 +12331,393 @@
       "qualities": [],
       "is_m3u8": true,
       "last_ok": "2026-12-29T18:56:58Z"
+    },
+    {
+      "id": "dg_6502494f4624450d",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (100p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008-video_eng=401000.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (100p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_d2d97689f775b410",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (200p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=751000.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (200p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_c5c89d6dc12001e6",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (350p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1001000.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (350p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_e084f414906214c8",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=2200000.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (750p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_cc3dea3937e34986",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (750p)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002-video_eng=1501000.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (750p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_4c2629d95f91a09b",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 7 224x100 493kbps\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (Auto) 224x100 493kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "224x100",
+          "bandwidth": 493000,
+          "codecs": "mp4a.40.2,avc1.66.30",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "448x200",
+          "bandwidth": 932000,
+          "codecs": "mp4a.40.2,avc1.66.30",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "784x350",
+          "bandwidth": 1197000,
+          "codecs": "mp4a.40.2,avc1.77.31",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "1680x750",
+          "bandwidth": 1727000,
+          "codecs": "mp4a.40.2,avc1.100.40",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": "1680x750",
+          "bandwidth": 2468000,
+          "codecs": "mp4a.40.2,avc1.100.40",
+          "frame_rate": "24"
+        },
+        {
+          "resolution": null,
+          "bandwidth": 68000,
+          "codecs": "mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": null,
+          "bandwidth": 136000,
+          "codecs": "mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_2b4c08dd6d5f1ba9",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=64008.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (Sub-stream)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_27df7e8dddbbfffb",
+      "type": "tv",
+      "name": "Torino vs Venezia - CRICFy LIVE (Sub-stream)",
+      "description": "Source: stremverse\nChecked OK\napplication/vnd.apple.mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/tears-of-steel-audio_eng=128002.m3u8",
+        "title": "Torino vs Venezia - CRICFy LIVE (Sub-stream)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "notWebReady": false
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:13Z"
+    },
+    {
+      "id": "dg_a69d1a31da81c277",
+      "type": "tv",
+      "name": "Torino vs Venezia - PLAYFy TV+ HD (1080p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1920x1080/2a5fQAfy0K82sLgf.m3u8",
+        "title": "Torino vs Venezia - PLAYFy TV+ HD (1080p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_12dc11527d846ae9",
+      "type": "tv",
+      "name": "Torino vs Venezia - PLAYFy TV+ HD (270p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/480x270/AZuFcmwpqX4BWOxP.m3u8",
+        "title": "Torino vs Venezia - PLAYFy TV+ HD (270p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_3ff1e646968ac4e5",
+      "type": "tv",
+      "name": "Torino vs Venezia - PLAYFy TV+ HD (360p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/640x360/cbF2KevkLS2CYoy7.m3u8",
+        "title": "Torino vs Venezia - PLAYFy TV+ HD (360p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_218c104f95f5063a",
+      "type": "tv",
+      "name": "Torino vs Venezia - PLAYFy TV+ HD (720p)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 0\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/avc1/1280x720/QetpVgsO82F_0JOi.m3u8",
+        "title": "Torino vs Venezia - PLAYFy TV+ HD (720p)\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_ffd920645d7d1a26",
+      "type": "tv",
+      "name": "Torino vs Venezia - PLAYFy TV+ HD (Auto)",
+      "description": "Source: stremverse\nChecked OK\napplication/x-mpegurl\nHLS qualities: 4 480x270 149kbps\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": false,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://video.twimg.com/amplify_video/2068980653379764224/pl/4ErSwN2cvg_DMLYw.m3u8?tag=28",
+        "title": "Torino vs Venezia - PLAYFy TV+ HD (Auto) 480x270 149kbps\nstremverse",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/122.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "480x270",
+          "bandwidth": 148591,
+          "codecs": "mp4a.40.2,avc1.4D4015",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 330693,
+          "codecs": "mp4a.40.2,avc1.4D401E",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 751983,
+          "codecs": "mp4a.40.2,avc1.64001F",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1920x1080",
+          "bandwidth": 2336265,
+          "codecs": "mp4a.40.2,avc1.640032",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
     },
     {
       "id": "dg_45e6f92964e88a6c",
@@ -13254,10 +13855,10 @@
       "is_m3u8": true
     },
     {
-      "id": "dg_e76a3490c292b276",
+      "id": "dg_34f3f918c884406d",
       "type": "tv",
-      "name": "NBA FHD (2) (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2027-01-02 03:40 UTC",
+      "name": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (Auto)",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2027-01-02 10:50 UTC",
       "posterShape": "square",
       "genres": [
         "stremverse"
@@ -13265,73 +13866,13 @@
       "ephemeral": true,
       "addon": "stremverse",
       "stream": {
-        "url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https",
-        "title": "NBA FHD (2) (Auto) 640x360 800kbps\nstremverse [may expire]",
-        "name": "Druggo",
-        "behaviorHints": {
-          "notWebReady": false
-        }
-      },
-      "qualities": [
-        {
-          "resolution": "640x360",
-          "bandwidth": 800000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "640x360",
-          "bandwidth": 800000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3000000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1280x720",
-          "bandwidth": 3000000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 5500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        },
-        {
-          "resolution": "1920x1080",
-          "bandwidth": 5500000,
-          "codecs": "avc1.64001f,mp4a.40.2",
-          "frame_rate": null
-        }
-      ],
-      "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:33Z"
-    },
-    {
-      "id": "dg_59778cc4c3fd88eb",
-      "type": "tv",
-      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET - AQ (Auto)",
-      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 6 640x360 800kbps\nLast checked: 2027-01-02 03:40 UTC",
-      "posterShape": "square",
-      "genres": [
-        "stremverse"
-      ],
-      "ephemeral": true,
-      "addon": "stremverse",
-      "stream": {
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET - AQ (Auto) 640x360 800kbps\nstremverse [may expire]",
+        "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+        "title": "Brighton Hove Albion vs Manchester United - SKY SPORTS EPL (Auto) 640x360 800kbps\nstremverse [may expire]",
         "name": "Druggo",
         "behaviorHints": {
           "proxyHeaders": {
             "request": {
-              "User-Agent": "Mozilla"
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
             }
           }
         }
@@ -13375,7 +13916,59 @@
         }
       ],
       "is_m3u8": true,
-      "last_ok": "2027-01-02T03:40:36Z"
+      "last_ok": "2027-01-02T10:50:12Z"
+    },
+    {
+      "id": "dg_59778cc4c3fd88eb",
+      "type": "tv",
+      "name": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (Auto)",
+      "description": "Source: stremverse\nEPHEMERAL/SIGNED - may expire\napplication/vnd.apple.mpegurl; charset=utf-8\nHLS qualities: 4 640x360 800kbps\nLast checked: 2027-01-02 10:50 UTC",
+      "posterShape": "square",
+      "genres": [
+        "stremverse"
+      ],
+      "ephemeral": true,
+      "addon": "stremverse",
+      "stream": {
+        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "title": "Sydney Thunder vs Perth Scorchers - SKY CRICKET AQ (Auto) 640x360 800kbps\nstremverse [may expire]",
+        "name": "Druggo",
+        "behaviorHints": {
+          "proxyHeaders": {
+            "request": {
+              "User-Agent": "Mozilla"
+            }
+          }
+        }
+      },
+      "qualities": [
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "640x360",
+          "bandwidth": 800000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        },
+        {
+          "resolution": "1280x720",
+          "bandwidth": 3000000,
+          "codecs": "avc1.64001f,mp4a.40.2",
+          "frame_rate": null
+        }
+      ],
+      "is_m3u8": true,
+      "last_ok": "2027-01-02T10:50:12Z"
     }
   ]
 }
